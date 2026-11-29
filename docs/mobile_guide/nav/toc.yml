@@ -1,0 +1,7 @@
+pdf: false
+name: DX Atlas Mobile
+items:
+    - name: User's Guide
+      href: ../index.md
+    - name: Privacy Policy
+      href: ../privacy.md

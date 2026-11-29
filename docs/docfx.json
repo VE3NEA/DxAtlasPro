@@ -14,7 +14,8 @@
     "resource": [
       {
         "files": [
-          "images/**"
+          "images/**",
+          "mobile_guide/*.{png,ico}"
         ]
       }
     ],
@@ -35,6 +36,38 @@
       "pdfCoverPage": "users_guide/pdf_cover.html",
       "_disableContribution": true,
       "_appFooter": "<span>© 2026 Alex Shovkoplyas, VE3NEA ·&nbsp;<a href=\"https://ve3nea.github.io/DxAtlasPro/privacy.html\">Privacy Policy</a> ·&nbsp;<a href=\"mailto:support@dxatlas.com\">support@dxatlas.com</a></span>"
+    },
+    "fileMetadata": {
+      "_appTitle": {
+        "mobile_guide/**": "DX Atlas Mobile"
+      },
+      "_appName": {
+        "mobile_guide/**": "DX Atlas Mobile"
+      },
+      "_appLogoPath": {
+        "mobile_guide/**": "mobile_guide/dxatlas_mobile_icon.png"
+      },
+      "_appFaviconPath": {
+        "mobile_guide/**": "mobile_guide/dxatlas_mobile.ico"
+      },
+      "_appLogoUrl": {
+        "mobile_guide/**": "index.html"
+      },
+      "_appFooter": {
+        "mobile_guide/**": "<span>© 2026 Alex Shovkoplyas, VE3NEA ·&nbsp;<a href=\"https://ve3nea.github.io/DxAtlasPro/mobile_guide/privacy.html\">Privacy Policy</a> ·&nbsp;<a href=\"mailto:support@dxatlas.com\">support@dxatlas.com</a></span>"
+      },
+      "_navRel": {
+        "mobile_guide/**": "nav/toc.html"
+      },
+      "_enableSearch": {
+        "mobile_guide/**": false
+      },
+      "_disableToc": {
+        "mobile_guide/**": true
+      },
+      "_noindex": {
+        "mobile_guide/**": true
+      }
     }
   }
 }
