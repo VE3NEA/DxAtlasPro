@@ -28,6 +28,12 @@ Closing a panel has these side effects:
 
 The status bar is always shown.
 
+## Full Screen
+
+**View > Full Screen**, or the **F11** key, shows the map alone on the whole screen, without its
+toolbar, the menu, the other panels and the status bar. With both maps shown, it is the Map, not
+the Second Map. The map's context menu still works. **Esc** or **F11** returns to the normal view.
+
 ## Docking and Floating
 
 Each panel can be docked - placed inside the main window, beside, above or below another panel, or
