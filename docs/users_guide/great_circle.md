@@ -10,13 +10,8 @@ drawing.
 
 ![The great circle from home to the mouse, on the rectangular map](../images/great_circle.png)
 
-To see the path between two other points, press the left mouse button on the first point and drag
-the mouse to the second: while the button is held, the map draws the great circle, short path and
-long path, between these points, and the [Status Bar](status_bar.md) shows the bearing and the distance along
-this path, from the point where you pressed the button. When you release the button, the great
-circle from your home location returns. While the **Great Circle**
-button is down, dragging the mouse draws this path instead of moving the map; use the mouse wheel to
-zoom, or click the button again to drag the map.
+While the **Great Circle** button is down, the map still pans and zooms as usual: drag it with the
+left mouse button and turn the mouse wheel to zoom.
 
 A click of the left mouse button - pressed and released without moving the mouse - freezes the path
 where it is: it stops following the mouse, so you can move the mouse to the [Status Bar](status_bar.md)

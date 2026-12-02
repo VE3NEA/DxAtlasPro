@@ -37,6 +37,8 @@ items:
     items:
     - name: The Lists Panel
       href: lists_panel.md
+    - name: Importing Logs and Lists
+      href: import.md
   - name: Settings
     items:
     - name: Settings Dialog

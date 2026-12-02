@@ -10,9 +10,10 @@ work or confirm them, and the map paints the items of the list selected.
 
 These layers keep lists:
 
-- **DXCC entities**, **WAE countries** and **WAS**;
+- **DXCC entities**, **DXCC deleted entities**, **WAE countries** and **WAS**;
 - **CQ zones**, **ITU zones (RSGB)** and **ITU zones (ARRL)**;
 - **IOTA groups**, **ARRL/RAC sections** and **FFMA grid squares**;
+- **VUCC** fields and squares; see [VUCC Grid Squares](vucc_grid.md);
 - **WAP Antarctic bases**;
 - your own layers; see [Create a Custom Layer](create_custom_layer.md).
 
@@ -27,6 +28,9 @@ are separate lists, as are bands and modes: "Worked", "Confirmed", "160 m", "CW"
 3. tick the checkbox of each item you have; type in the **Search** box to find an item quickly. On
    the DXCC layer, typing the callsign of a station you worked finds its entity; see
    [Prefix Search](prefix_search.md).
+
+Instead of ticking the items by hand, you can fill the lists from your log; see
+[Importing Logs and Lists](import.md).
 
 The lists are saved as soon as a checkbox changes, in the file `Lists.json` in the user data
 folder, with a backup copy, `Lists.json.bak`, beside it. **Help > Data Folder...** opens that

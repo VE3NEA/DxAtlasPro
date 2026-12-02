@@ -32,7 +32,7 @@ The status bar is always shown.
 
 **View > Full Screen**, or the **F11** key, shows the map alone on the whole screen, without its
 toolbar, the menu, the other panels and the status bar. With both maps shown, it is the Map, not
-the Second Map. The map's context menu still works. **Esc** or **F11** returns to the normal view.
+the Second Map; with the Map hidden, it is the Second Map. The map's context menu still works. **Esc** or **F11** returns to the normal view.
 
 ## Docking and Floating
 

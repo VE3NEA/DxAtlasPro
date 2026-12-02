@@ -18,6 +18,10 @@ subdivisions. Each one switches a set of boundaries and its prefix labels togeth
   DXCC, call area and province boundaries, so WAE Entities and DXCC Entities are never on together:
   ticking one clears the other.
 
+**DXCC Deleted**, further down the same menu, shows the prefixes of the 62 deleted DXCC entities,
+such as Aldabra (VQ9) or Abu Ail Is. (A1), in light red at the places they were. It is off when
+the program starts for the first time.
+
 Hover the mouse over a prefix to see the name of its entity, province or call area; for a call
 area, its definition. Click a prefix to see its [Item Details](item_details.md): the prefix, the CQ
 and ITU zones, the continent, the ADIF number and the local time.
@@ -33,6 +37,10 @@ closes its rows. Type a callsign in the Search box to find its entity; see
 With a list selected, only the DXCC entities have checkboxes: a DXCC list is a list of entities,
 and the call areas and provinces under them are there to be looked up. See
 [Award Tracking](award_tracking.md).
+
+The **DXCC deleted entities** layer lists the deleted entities with their prefixes. It keeps lists
+of its own, so that the QSOs with entities deleted since are tracked too; an ADIF import puts such
+QSOs in this layer's lists. See [Importing Logs and Lists](import.md).
 
 The **WAE countries** layer lists the WAE countries by their prefixes, and the **WAS** layer the 50
 US states, Alaska and Hawaii among them, for the Worked All States award.
