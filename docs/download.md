@@ -4,10 +4,10 @@
 
 ### Current Version
 
-DX Atlas Pro v.1.5
+DX Atlas Pro v.1.6
 
-- Windows: [DxAtlasProSetup-v.1.5.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.5/DxAtlasProSetup-v.1.5.exe)
-- Linux x64: [DxAtlasPro-v.1.5-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.5/DxAtlasPro-v.1.5-linux-x64.tar.gz)
+- Windows: [DxAtlasProSetup-v.1.6.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.6/DxAtlasProSetup-v.1.6.exe)
+- Linux x64: [DxAtlasPro-v.1.6-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.6/DxAtlasPro-v.1.6-linux-x64.tar.gz)
 
 See [System Requirements](users_guide/system_requirements.md) and
 [Installation](users_guide/installation.md).
@@ -23,6 +23,15 @@ See [All Releases](https://github.com/VE3NEA/DxAtlasPro/releases)
 <br>
 
 ### Release Notes
+
+#### v.1.6
+
+- import of ADIF files and old DX Atlas pin and grid lists
+- new VUCC layer in the Lists panel
+- deleted DXCC entities on the map and in the Lists
+- full Screen (F11) mode
+- pan and drag enabled with the Great Circle button down
+- custom lines set via DXView automation are now 2 px wide
 
 #### v.1.5
 
