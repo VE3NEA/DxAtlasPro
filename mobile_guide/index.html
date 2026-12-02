@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>DX Atlas Mobile User&#39;s Guide | DX Atlas Mobile </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="DX Atlas Mobile User&#39;s Guide | DX Atlas Mobile ">
+      
+      
+      <link rel="icon" href="../mobile_guide/dxatlas_mobile.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="nav/toc.html">
+      <meta name="docfx:tocrel" content="nav/toc.html">
+      <meta name="searchOption" content="noindex">
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/VE3NEA/DxAtlasPro/blob/master/docs/mobile_guide/index.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="../mobile_guide/dxatlas_mobile_icon.png" alt="DX Atlas Mobile">
+            DX Atlas Mobile
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="dx-atlas-mobile-users-guide">DX Atlas Mobile User's Guide</h1>
+
+<img class="page-icon" src="dxatlas_mobile_icon.png" alt="DX Atlas Mobile Icon">
+<h2 id="overview">Overview</h2>
+<p>DX Atlas Mobile is a world atlas for Radio Amateurs on Android: a shaded-relief map of the world
+with the Amateur Radio layers, and ionospheric and propagation maps computed on the phone. It is
+made for a quick look on the go - where a station is, which zone or entity it is in, the bearing
+and distance to it, and whether a band is open there.</p>
+<p><img src="map.png" alt="The map"></p>
+<h3 id="features">Features</h3>
+<ul>
+<li>three map projections: rectangular, azimuthal and globe, with shaded relief, ocean depth, lakes,
+rivers, glaciers and urban areas;</li>
+<li>countries, provinces and states, cities, seas, mountains and time zones;</li>
+<li>DXCC entities and their call areas and provinces, WAE entities, CQ zones, ITU zones in the ARRL
+and the RSGB versions, IOTA groups, ARRL sections, VUCC and FFMA grid squares and WAP Antarctic
+bases;</li>
+<li>the gray line and the sun;</li>
+<li>Great Circle paths from your home location;</li>
+<li>details of any point on the map: its location, elevation, grid square, bearing and distance
+from home, sunrise and sunset, and the entities, zones and other items there;</li>
+<li>the lists of every layer, with search by name or prefix;</li>
+<li>ionospheric maps computed with the IRI-2026 model, the auroral oval from the NOAA Space Weather
+Prediction Center, and HF propagation maps computed with the DVOACAP engine for your station.</li>
+</ul>
+<h3 id="free-and-premium">Free and Premium</h3>
+<p>The app is free, with a banner ad below the map. One purchase, <strong>Get Premium</strong> in the menu,
+removes the banner and adds:</p>
+<ul>
+<li>a fixed time in the <a href="#time">Time sheet</a>: the gray line and the ionospheric and propagation
+maps for any month of the current year and any hour of the day;</li>
+<li>editing of the map colours in <a href="#colors">Settings</a>.</li>
+</ul>
+<p>See <a href="#premium-and-ads">Premium and Ads</a>. What the app does with your data is in the
+<a href="privacy.html">Privacy Policy</a>.</p>
+<h3 id="more-functions">More Functions</h3>
+<p>Those who need even more functions - award tracking, pins, custom layers, propagation charts and
+more - should look at <a href="https://ve3nea.github.io/DxAtlasPro/">DX Atlas Pro</a>, the desktop version
+of the atlas for Windows and Linux.</p>
+<h3 id="requirements">Requirements</h3>
+<ul>
+<li>Android 8.0 or later;</li>
+<li>a 64-bit ARM processor and OpenGL ES 3.0, which nearly every phone and tablet made since 2017
+has;</li>
+<li>an internet connection for the ads and the real-time space-weather data; the map, the lists and
+the ionospheric and propagation maps work offline.</li>
+</ul>
+<p><em>The real-time data - the auroral oval, the Ap index and the sunspot numbers - are available only
+as long as the NOAA Space Weather Prediction Center, the GFZ Helmholtz Centre for Geosciences and
+irimodel.org provide them on the web.</em></p>
+<h2 id="the-map">The Map</h2>
+<p>The map fills the screen. Over it are the menu button in the top left corner, a column of round
+buttons on the right edge, and, while an ionospheric or propagation map is shown, its legend in
+the bottom left corner. In the free version, the banner ad sits below the map.</p>
+<h3 id="the-menu">The Menu</h3>
+<p>The menu button (☰) opens the menu:</p>
+<p><img src="drawer.png" alt="The menu"></p>
+<ul>
+<li><strong>Projection</strong> - Rectangular, Azimuthal or Globe;</li>
+<li><strong>Map Layers</strong> - the layers, lines and labels on the map; see <a href="#map-layers">Map Layers</a>;</li>
+<li><strong>Ionosphere</strong> - the ionospheric and propagation maps; see <a href="#ionosphere-and-propagation">Ionosphere and Propagation</a>;</li>
+<li><strong>Lists</strong> - the lists of the map's items; see <a href="#lists-and-search">Lists and Search</a>;</li>
+<li><strong>Settings</strong> - see <a href="#settings">Settings</a>;</li>
+<li><strong>Get Premium</strong> - the purchase; see <a href="#premium-and-ads">Premium and Ads</a>;</li>
+<li><strong>User's Guide</strong> - this guide, in the browser;</li>
+<li><strong>Privacy Options</strong> - shown only where the law requires it, for example in the European Union;
+see <a href="#ads-and-your-privacy">Ads and Your Privacy</a>.</li>
+</ul>
+<h3 id="the-buttons">The Buttons</h3>
+<ul>
+<li><strong>Search</strong> (🔍) opens the <a href="#lists-and-search">Lists</a> screen on the DXCC entities with the
+keyboard up, ready to type a callsign prefix or a name.</li>
+<li><strong>Home</strong> (⌂) zooms the map out fully and centres it on your
+<a href="#home-location">home location</a>; the rectangular map is centred on 0°, 0° instead.</li>
+<li><strong>Great Circle</strong> (⤢) turns Great Circle mode on and off. See <a href="#great-circle">Great Circle</a> below.</li>
+<li><strong>Time</strong> (🕒) opens the <a href="#time">Time sheet</a>. It is shown only while the gray line, an
+ionospheric map or the propagation map is on the map.</li>
+</ul>
+<h3 id="gestures">Gestures</h3>
+<table>
+<thead>
+<tr>
+<th>Gesture</th>
+<th>Rectangular</th>
+<th>Azimuthal</th>
+<th>Globe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drag</td>
+<td>pans the map</td>
+<td>moves the map on the screen</td>
+<td>rotates the globe</td>
+</tr>
+<tr>
+<td>Pinch</td>
+<td>zooms about the pinch point</td>
+<td>zooms about the centre</td>
+<td>zooms about the centre</td>
+</tr>
+<tr>
+<td>Double tap</td>
+<td>zooms in one step</td>
+<td>zooms in one step</td>
+<td>zooms in one step</td>
+</tr>
+<tr>
+<td>Tap</td>
+<td>shows the details</td>
+<td>shows the details</td>
+<td>shows the details</td>
+</tr>
+<tr>
+<td>Long tap</td>
+<td>opens the menu of the point</td>
+<td>opens the menu of the point</td>
+<td>opens the menu of the point</td>
+</tr>
+</tbody>
+</table>
+<p>A drag on the azimuthal map moves the whole map on the screen and leaves its centre where it is,
+so every bearing and distance on it stays true. To centre the azimuthal map on another place, use
+<strong>Set as Center</strong> in the long-tap menu.</p>
+<h3 id="details">Details</h3>
+<p>A tap on the map opens the details of the point in a sheet from the bottom of the screen:</p>
+<p><img src="details_sheet.png" alt="The details of a point"></p>
+<ul>
+<li>the point's location, elevation, bearing and distance from your home location on
+the short path and the long path (LP), grid square, and the sunrise and sunset there in UTC;</li>
+<li>the values there of the ionospheric or propagation map shown;</li>
+<li>below a line, every item of the map's layers at the point - the country, the DXCC entity with
+its prefix, zones, continent and ADIF number, the time zone with its local time, and so on.</li>
+</ul>
+<p>Drag the sheet down, or press Back, to close it.</p>
+<h3 id="the-long-tap-menu">The Long-Tap Menu</h3>
+<p>A long tap on the map opens the menu of that point:</p>
+<p><img src="long_tap_menu.png" alt="The long-tap menu"></p>
+<ul>
+<li><strong>Show Details</strong> - the details, as a tap shows them;</li>
+<li><strong>Find in List</strong> - opens the <a href="#lists-and-search">Lists</a> screen with the item at the point selected;</li>
+<li><strong>Set as Center</strong> and <strong>Set Antipode as Center</strong> - on the azimuthal map only, centre the map on
+the point or on the point opposite it on the globe;</li>
+<li><strong>Set Home Location Here</strong> - makes the point your home location, after a question.</li>
+</ul>
+<h3 id="great-circle">Great Circle</h3>
+<p>With the <strong>Great Circle</strong> button on, the map draws the great circle path from your home location,
+the shortest route over the globe. A tap on the map moves the end of the path to the place tapped. Turn the button off to hide the path.</p>
+<h3 id="the-gray-line">The Gray Line</h3>
+<p>The gray line, the band of twilight between day and night, is drawn as a lighter shadow over the
+twilight zone and a darker one over the night side, with the sun glyph at the point where the sun
+is overhead. Turn it on and off in <a href="#map-layers">Map Layers</a>, under <strong>Lines</strong>, and set its parts
+and the twilight kind in <a href="#gray-line">Settings</a>. What the gray line means for DX'ing is
+explained in <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#gray-line">Reading the Maps for DX'ing</a>.</p>
+<h2 id="map-layers">Map Layers</h2>
+<p><strong>Map Layers</strong> in the menu opens a sheet of switches over the lower half of the screen. The map
+above it stays visible, so you can see what each switch changes. The switches are in four tabs:</p>
+<p><img src="map_layers_sheet.png" alt="The Map Layers sheet"></p>
+<table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>Switches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Layers</td>
+<td>Land Relief, Ocean Relief, Home, Lakes, Rivers, Ice Shelves, Urban Areas</td>
+</tr>
+<tr>
+<td>Lines</td>
+<td>Political Boundaries, Graticule, Azimuth/Distance, Time Zones, Gray Line, Date Line</td>
+</tr>
+<tr>
+<td>Labels</td>
+<td>Countries, Islands, Cities, Seas, Lakes and Rivers, Mountains, Physical Features</td>
+</tr>
+<tr>
+<td>Amateur Radio</td>
+<td>DXCC Entities, Call Areas, Provinces, WAE Entities, CQ Zones, ITU Zones (RSGB), ITU Zones (ARRL), IOTA Groups, ARRL Sections, FFMA Grid Squares, VUCC Grid Squares, WAP Antarctic Bases</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Home</strong> marks your home location with an antenna glyph. <strong>Azimuth/Distance</strong> draws the rings of
+distance and the lines of bearing from the centre of the azimuthal map. The switches are kept
+when the app is closed.</p>
+<p>A tap on the map shows the items of every layer at that point: see
+<a href="#details">Details</a>. The items of each layer are listed in <a href="#lists-and-search">Lists and Search</a>.</p>
+<h2 id="lists-and-search">Lists and Search</h2>
+<p><strong>Lists</strong> in the menu, or the <strong>Search</strong> button on the map, opens the Lists screen: the items of
+one map layer, with a search box.</p>
+<p><img src="lists.png" alt="The Lists screen"></p>
+<ul>
+<li>The <strong>layer</strong> box at the top chooses the list: DXCC entities, CQ zones, IOTA groups, countries,
+cities and the other layers of the map.</li>
+<li>The <strong>Search</strong> box filters the list as you type. In the DXCC entities, it finds an entity by
+its name or by a callsign or prefix: type <code>VP2E</code> or <code>VP2EAB</code> to find Anguilla. The ✕ button
+clears the box.</li>
+<li>The DXCC entities are a tree: the ▸ arrow before an entity opens its call areas and provinces.</li>
+<li>A tap on a row closes the screen and shows that item on the map.</li>
+<li>The <strong>(i)</strong> button at the end of a row opens the item's details without leaving the list.</li>
+<li>The count of items in the list is at the bottom.</li>
+</ul>
+<p>Press Back to return to the map. <strong>Find in List</strong> in the map's
+<a href="#the-long-tap-menu">long-tap menu</a> opens this screen the other way round, with the item
+at the point selected.</p>
+<p>The Search box matches names letter by letter, ignoring case; with <strong>Phonetic</strong> set in
+<a href="#search">Settings</a> it matches them by their sound, so <em>Gray</em> finds <em>Grey</em>.</p>
+<h2 id="ionosphere-and-propagation">Ionosphere and Propagation</h2>
+<p><strong>Ionosphere</strong> in the menu, or a tap on the map's legend, opens the Ionosphere sheet. The maps
+are computed on the phone, for the current time or for the time set in the <a href="#time">Time sheet</a>,
+from the real-time sunspot number and Ap index.</p>
+<p><img src="ionosphere_sheet.png" alt="The Ionosphere sheet"></p>
+<h3 id="hf-propagation">HF Propagation</h3>
+<p>The propagation map shows how strong your signal would be at every point of the globe on one band,
+computed with the DVOACAP engine from your <a href="#home-location">home location</a> and your
+station as set in <a href="#propagation">Settings</a>.</p>
+<ul>
+<li><strong>None</strong> turns the propagation map off.</li>
+<li><strong>80 m</strong> to <strong>10 m</strong> show the map on that band. It is drawn in bands of S-meter readings from S1
+up to S9+12 dB, and left clear below S1.</li>
+<li><strong>Long Path</strong> computes the signal along the long path, the longer arc of the great circle,
+instead of the short path.</li>
+</ul>
+<p>The map is computed for each quarter hour, and computed again when your settings change. How to
+read it is explained in <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#hf-propagation">Reading the Maps for DX'ing</a>.</p>
+<p><img src="propagation_map.png" alt="The 12 m propagation map and the auroral oval on the globe"></p>
+<h3 id="ionospheric-map">Ionospheric Map</h3>
+<p>One ionospheric map at a time, in place of the propagation map:</p>
+<ul>
+<li><strong>F2 Layer Critical Frequency</strong> (foF2) and <strong>MUF for 3000 km</strong> - see
+<a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#fof2-and-muf3000">foF2 and MUF(3000)</a>;</li>
+<li><strong>F2 Layer Peak Height</strong> (hmF2) - see <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#hmf2">hmF2</a>;</li>
+<li><strong>E Layer Critical Frequency</strong> (foE) - see <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#foe">foE</a>;</li>
+<li><strong>D Layer Peak Electron Density</strong> (NmD) - see <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#nmd">NmD</a>.</li>
+</ul>
+<p><strong>Magnetic Dip</strong> and <strong>Aurora</strong> are drawn alone or over any map:</p>
+<ul>
+<li><strong>Magnetic Dip</strong> - the dip equator and the lines of 20° and 40° magnetic dip on either side of
+it; see <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#magnetic-dip">Magnetic Dip</a>;</li>
+<li><strong>Aurora</strong> - the auroral oval, the probability of visible aurora, from the NOAA Space Weather
+Prediction Center; see <a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html#the-aurora-oval">The Aurora Oval</a>.</li>
+</ul>
+<h3 id="the-legend">The Legend</h3>
+<p>While a map is shown, its legend is in the bottom left corner of the map. Its first line names the
+map and the time it is computed for: <em>HF Propagation, 20 m, 22:45Z</em>. The values of the maps at a
+point are in that point's <a href="#details">details</a>.</p>
+<h3 id="sources">Sources</h3>
+<p>The bottom of the sheet shows where the maps' inputs come from:</p>
+<ul>
+<li><strong>Sunspot Number</strong> - the smoothed sunspot number, from the index file that comes with the app,
+updated from irimodel.org once a month;</li>
+<li><strong>Ap</strong> - the geomagnetic index, downloaded from the GFZ Helmholtz Centre for Geosciences every
+few hours;</li>
+<li><strong>Auroral Oval</strong> - the time the oval was downloaded from NOAA and the time it was observed.</li>
+</ul>
+<p>Without an internet connection the maps are computed from the index file that comes with the app.
+The data is downloaded only while a map that needs it is shown, never in the background.</p>
+<h2 id="time">Time</h2>
+<p>The map always shows the present moment: the gray line, the ionospheric maps and the propagation
+map follow the phone's clock. In the premium version, the Time sheet shows them at another time,
+to see, for example, when a band opens to a place later today or how it changes with the season.</p>
+<p>The <strong>Time</strong> button (🕒) is shown on the map while the gray line, an ionospheric map or the
+propagation map is on. A tap on it opens the Time sheet:</p>
+<p><img src="time_sheet.png" alt="The Time sheet"></p>
+<ul>
+<li><strong>Now</strong> / <strong>Fixed</strong> - the button names the state. <strong>Now</strong> means the maps follow the clock; a tap
+on it fixes the time at the current whole hour, and the button reads <strong>Fixed</strong>. A tap on
+<strong>Fixed</strong> returns to the clock.</li>
+<li><strong>◀ Jan ▶</strong> - the month, of the current year, stepped by the arrows while the time is fixed;</li>
+<li><strong>◀ 22:00Z ▶</strong> - the hour, in UTC, stepped by the arrows while the time is fixed.</li>
+</ul>
+<p>The maps change as soon as the time does, so you can step through the hours and watch the gray
+line and the propagation map move. The time set lasts while the sheet is open: closed, the maps
+return to the present. The legend's first line ends with the time the maps are shown for.</p>
+<p>In the free version the sheet shows the current time, and a tap on <strong>Now</strong> offers the premium
+version.</p>
+<h2 id="settings">Settings</h2>
+<p><strong>Settings</strong> in the menu opens the list of the settings' categories, each with a summary of its
+current values. A tap on a category opens its settings; a tap on a setting changes it. Press Back
+or the ← arrow to return. The settings are kept on the phone.</p>
+<h3 id="home-location">Home Location</h3>
+<p>Your station's location, from which the bearings, the distances, the Great Circle paths and the
+propagation map are taken.</p>
+<ul>
+<li><strong>Latitude</strong> and <strong>Longitude</strong> - in degrees, positive north and east;</li>
+<li><strong>Grid Square</strong> - your 4- or 6-character Maidenhead grid square; the latitude and longitude move
+to its centre;</li>
+<li><strong>Use Current Location</strong> - sets the home location to where the phone is, once. The first time,
+Android asks for the permission to read the phone's approximate location.</li>
+</ul>
+<p>At the first start, the app asks whether to use the phone's current location as your home
+location; the answer <strong>Later</strong> leaves it at 0°, 0° until you set it here. You can also set it with
+<strong>Set Home Location Here</strong> in the map's <a href="#the-long-tap-menu">long-tap menu</a>. The app
+reads the phone's location only when you ask it to, and never follows the phone.</p>
+<h3 id="propagation">Propagation</h3>
+<p>Your station, for the <a href="#hf-propagation">propagation map</a>:</p>
+<ul>
+<li><strong>Transmitter Power, W</strong>;</li>
+<li><strong>Transmit Antenna Gain, dBi</strong> and <strong>Receive Antenna Gain, dBi</strong> - the antennas' gain over
+isotropic, taken as the same in every direction;</li>
+<li><strong>Minimum Takeoff Angle, °</strong> - the lowest elevation angle the antennas radiate at;</li>
+<li><strong>Man-made Noise</strong> - the noise at the receiving end: Industrial, Residential, Rural or Remote;</li>
+<li><strong>Use STORM Model</strong> - adjusts the ionosphere for a geomagnetic storm, from the Ap index.</li>
+</ul>
+<h3 id="units">Units</h3>
+<ul>
+<li><strong>Distance</strong> - km / m, Miles / Feet or Nautical Miles / Feet.</li>
+</ul>
+<h3 id="gray-line">Gray Line</h3>
+<ul>
+<li><strong>Sun</strong> - the sun glyph at the point where the sun is overhead;</li>
+<li><strong>Terminator</strong> - the line between day and night;</li>
+<li><strong>Twilight Shadow</strong> - a lighter band between the terminator and the night shadow;</li>
+<li><strong>Night Shadow</strong> - the darker shadow over the night side;</li>
+<li><strong>Twilight</strong> - where the twilight shadow ends and the night shadow begins: the sun 6° (Civil),
+12° (Nautical) or 18° (Astronomical) under the horizon.</li>
+</ul>
+<h3 id="search">Search</h3>
+<ul>
+<li><strong>Name Search</strong> - how the <a href="#lists-and-search">Search box</a> matches names: <strong>Exact</strong>, by their
+letters, ignoring case, or <strong>Phonetic</strong>, by their sound, so <em>Gray</em> finds <em>Grey</em>.</li>
+</ul>
+<h3 id="display">Display</h3>
+<ul>
+<li><strong>Render Scale</strong> - the map's drawing resolution as a part of the screen's. A lower scale pans
+faster and draws larger labels; a higher one draws a sharper map on a fast phone. It takes effect
+at the next start of the app.</li>
+</ul>
+<h3 id="colors">Colors</h3>
+<p>The colours of the map, in six groups: Land and Water, Boundaries, Lines, Labels, Amateur Radio
+Layers and Amateur Radio Labels. A tap on a colour opens the colour picker. <strong>Reset All Colors</strong>
+returns every colour to its default.</p>
+<p>Editing the colours is part of the <a href="#the-premium-version">premium version</a>; in the free version a
+tap on <strong>Colors</strong> offers it.</p>
+<h2 id="reading-the-maps">Reading the Maps</h2>
+<p>What the ionospheric maps, the gray line and the propagation map tell a DXer is explained in
+<a href="https://ve3nea.github.io/DxAtlasPro/users_guide/reading_the_maps.html">Reading the Maps for DX'ing</a>,
+a page of the User's Guide of DX Atlas Pro, the desktop version of the atlas.</p>
+<h2 id="premium-and-ads">Premium and Ads</h2>
+<h3 id="the-premium-version">The Premium Version</h3>
+<p>DX Atlas Mobile is free, with a banner ad below the map. <strong>Get Premium</strong> in the menu buys the
+premium version through Google Play, once, with no subscription. The premium version:</p>
+<ul>
+<li>shows no ads;</li>
+<li>sets a fixed time in the <a href="#time">Time sheet</a>;</li>
+<li>edits the map colours in <a href="#colors">Settings</a>.</li>
+</ul>
+<p>The purchase belongs to your Google account: installed again, or on another phone signed in to the
+same account, the app finds it at the start. Refunds are handled by Google Play under its refund
+policy.</p>
+<h3 id="ads-and-your-privacy">Ads and Your Privacy</h3>
+<p>The banner ads are served by Google AdMob. In the European Economic Area, the United Kingdom and
+Switzerland, the app asks at the first start, in a form provided by Google, whether you agree to
+the use of your data for personalised ads:</p>
+<ul>
+<li><strong>Consent</strong> - the ads may be chosen from your interests;</li>
+<li><strong>Do not consent</strong> or <strong>Manage options</strong> - the ads are not personalised, or are limited ads,
+which use no advertising identifier and no cookies.</li>
+</ul>
+<p>Whatever you answer, the app works the same. To change your answer later, tap <strong>Privacy Options</strong>
+in the menu; it is shown wherever the form is required. Elsewhere, you can turn off personalised
+ads for all apps in Android's <strong>Settings &gt; Google &gt; Ads</strong> (or <strong>Settings &gt; Security and privacy &gt;
+Privacy &gt; Ads</strong>, depending on the phone).</p>
+<p>What data the app and the ads use is described in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+</article>
+
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>© 2026 Alex Shovkoplyas, VE3NEA ·&nbsp;<a href="https://ve3nea.github.io/DxAtlasPro/mobile_guide/privacy.html">Privacy Policy</a> ·&nbsp;<a href="mailto:support@dxatlas.com">support@dxatlas.com</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

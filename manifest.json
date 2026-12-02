@@ -865,6 +865,149 @@
       "version": ""
     },
     {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/details_sheet.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/details_sheet.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/drawer.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/drawer.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/dxatlas_mobile.ico",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/dxatlas_mobile.ico"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/dxatlas_mobile_icon.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/dxatlas_mobile_icon.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "mobile_guide/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "mobile_guide/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/ionosphere_sheet.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/ionosphere_sheet.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/lists.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/lists.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/long_tap_menu.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/long_tap_menu.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/map.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/map.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/map_layers_sheet.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/map_layers_sheet.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "mobile_guide/nav/toc.yml",
+      "output": {
+        ".json": {
+          "relative_path": "mobile_guide/nav/toc.json"
+        },
+        ".html": {
+          "relative_path": "mobile_guide/nav/toc.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "mobile_guide/privacy.md",
+      "output": {
+        ".html": {
+          "relative_path": "mobile_guide/privacy.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/propagation_map.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/propagation_map.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/time_sheet.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/time_sheet.png"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Conceptual",
       "source_relative_path": "privacy.md",
       "output": {
