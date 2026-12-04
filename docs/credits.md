@@ -76,5 +76,7 @@ DX Atlas Pro in the `licenses` folder.
 
 - [Inter](https://rsms.me/inter/) font — SIL OFL 1.1
 - [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft — MIT
+- [Twemoji](https://github.com/jdecked/twemoji) sun, by Twitter, Inc. and other contributors,
+  the gray line's sun glyph — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Font Awesome Free](https://fontawesome.com) 7.3.1 icons, © 2026 Fonticons, Inc., used unmodified as the toolbar glyphs — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Atlas icons created by Luvdat - Flaticon](https://www.flaticon.com/free-icons/atlas) — the program icon and favicon
