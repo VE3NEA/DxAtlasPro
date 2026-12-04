@@ -58,3 +58,15 @@
 article {
   font-size: 1.125rem;
 }
+
+/* the footer's links, _appFooter in docfx.json: after the copyright on one line, and on a phone,
+   narrower than Bootstrap's 576-pixel breakpoint, on a line of their own without the leading dot */
+@media (max-width: 575.98px) {
+  .footer-links {
+    display: block;
+  }
+
+  .footer-lead {
+    display: none;
+  }
+}
