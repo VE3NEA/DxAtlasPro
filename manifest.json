@@ -1,5 +1,5 @@
 {
-  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
   "source_base_path": "/home/runner/work/DxAtlasPro/DxAtlasPro/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -860,6 +860,16 @@
       "output": {
         ".html": {
           "relative_path": "license.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "mobile_guide/credits.md",
+      "output": {
+        ".html": {
+          "relative_path": "mobile_guide/credits.html"
         }
       },
       "version": ""
