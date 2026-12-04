@@ -54,7 +54,7 @@
         "mobile_guide/**": "index.html"
       },
       "_appFooter": {
-        "mobile_guide/**": "<span>© 2026 Alex Shovkoplyas, VE3NEA ·&nbsp;<a href=\"https://ve3nea.github.io/DxAtlasPro/mobile_guide/privacy.html\">Privacy Policy</a> ·&nbsp;<a href=\"https://ve3nea.github.io/DxAtlasPro/mobile_guide/credits.html\">Credits</a> ·&nbsp;<a href=\"mailto:support@dxatlas.com\">support@dxatlas.com</a></span>"
+        "mobile_guide/**": "<span>© 2026 Alex Shovkoplyas, VE3NEA<span class=\"footer-links\"><span class=\"footer-lead\"> ·&nbsp;</span><a href=\"https://ve3nea.github.io/DxAtlasPro/mobile_guide/privacy.html\">Privacy Policy</a> ·&nbsp;<a href=\"https://ve3nea.github.io/DxAtlasPro/mobile_guide/credits.html\">Credits</a> ·&nbsp;<a href=\"mailto:support@dxatlas.com\">support@dxatlas.com</a></span></span>"
       },
       "_navRel": {
         "mobile_guide/**": "nav/toc.html"
