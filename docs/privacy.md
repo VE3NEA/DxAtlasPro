@@ -24,7 +24,8 @@ browser.
 ## Purchases
 
 When you buy a registration key, you enter your name, email address and billing details at the
-checkout of the store, [BMT Micro](https://www.bmtmicro.com/). The store processes your payment under its own privacy
+checkout of the store you buy from, [BMT Micro](https://www.bmtmicro.com/) or
+[PayPro Global](https://payproglobal.com/). The store processes your payment under its own privacy
 policy; we never see your card or payment details.
 
 The store passes the order to us. We use it as follows:
@@ -54,4 +55,4 @@ You can ask us what personal data we hold about you, and ask us to correct or de
 writing to [support@dxatlas.com](mailto:support@dxatlas.com). Records we must keep by law are
 kept for the period the law requires. For data held by a store, contact that store.
 
-*Last updated 2026-11-10*
+*Last updated 2026-12-05*

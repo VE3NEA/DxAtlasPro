@@ -12,8 +12,9 @@ is entered.
 
 ## The store
 
-Registration keys are sold by [BMT Micro](https://www.bmtmicro.com/), an online store acting as the
-merchant of record for your order.
+Registration keys are sold by two online stores, [BMT Micro](https://www.bmtmicro.com/) and
+[PayPro Global](https://payproglobal.com/). The store you buy from acts as the merchant of record
+for your order.
 
 The store processes your payment, charges and remits any applicable sales tax or VAT, issues the
 invoice and handles billing questions, under its own terms of sale, which you accept at its
@@ -49,4 +50,4 @@ These terms are governed by the laws of the Province of Ontario and the federal 
 applicable therein. Nothing in these terms limits any right you have under the consumer
 protection laws of your country.
 
-*Last updated 2026-11-10*
+*Last updated 2026-12-05*

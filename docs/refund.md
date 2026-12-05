@@ -15,8 +15,9 @@ Within 30 days of purchase, an order is refunded:
 
 ## How to ask for a refund
 
-Refunds are handled by the store, [BMT Micro](https://www.bmtmicro.com/), which is the merchant of
-record for your order: ask through its customer support.
+Refunds are handled by the store you bought from, [BMT Micro](https://www.bmtmicro.com/) or
+[PayPro Global](https://payproglobal.com/), which is the merchant of record for your order: ask
+through its customer support.
 
 Give the store your order id, which is in its order email, and the reason for the refund. The
 refund is paid to your original payment method; the time it takes to reach your account depends
@@ -30,4 +31,4 @@ so that we can try to resolve it.
 The registration key of a refunded order is revoked, and later versions of DX Atlas Pro do not
 accept it.
 
-*Last updated 2026-11-10*
+*Last updated 2026-12-05*
