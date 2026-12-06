@@ -915,6 +915,16 @@
       "version": ""
     },
     {
+      "type": "Resource",
+      "source_relative_path": "mobile_guide/google_play_badge.png",
+      "output": {
+        "resource": {
+          "relative_path": "mobile_guide/google_play_badge.png"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Conceptual",
       "source_relative_path": "mobile_guide/index.md",
       "output": {
