@@ -50,7 +50,7 @@ law, and do not sell, rent or share them with anyone or use them for marketing.
 
 ## Children
 
-The app is not directed at children under 13.
+The app is intended for users aged 16 and over and is not directed at children.
 
 ## This Website
 
@@ -71,4 +71,4 @@ writing to [support@dxatlas.com](mailto:support@dxatlas.com). Records we must ke
 kept for the period the law requires. For data held by Google, use your Google account's privacy
 settings or contact Google.
 
-*Last updated 2026-11-28*
+*Last updated 2026-12-06*
