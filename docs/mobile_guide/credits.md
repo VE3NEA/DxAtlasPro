@@ -82,3 +82,4 @@ shown.
   the gray line's sun glyph — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) house, by Microsoft, the home
   location's glyph — MIT
+- Google Play and the Google Play logo are trademarks of Google LLC.

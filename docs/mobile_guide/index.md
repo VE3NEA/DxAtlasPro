@@ -13,9 +13,9 @@ and distance to it, and whether a band is open there.
 
 ### Get the App
 
-DX Atlas Mobile is available on
-[Google Play](https://play.google.com/store/apps/details?id=com.ve3nea.dxatlas_mobile), for
-Android 7.0 and later.
+DX Atlas Mobile is available on Google Play, for Android 8.0 and later.
+
+<a href="https://play.google.com/store/apps/details?id=com.ve3nea.dxatlas_mobile"><img src="google_play_badge.png" alt="Get it on Google Play" width="200"/></a>
 
 ### Features
 
