@@ -11,6 +11,12 @@ and distance to it, and whether a band is open there.
 
 ![The map](map.png)
 
+### Get the App
+
+DX Atlas Mobile is available on
+[Google Play](https://play.google.com/store/apps/details?id=com.ve3nea.dxatlas_mobile), for
+Android 7.0 and later.
+
 ### Features
 
 - three map projections: rectangular, azimuthal and globe, with shaded relief, ocean depth, lakes,
