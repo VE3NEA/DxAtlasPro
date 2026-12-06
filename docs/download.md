@@ -4,10 +4,10 @@
 
 ### Current Version
 
-DX Atlas Pro v.1.6
+DX Atlas Pro v.1.7
 
-- Windows: [DxAtlasProSetup-v.1.6.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.6/DxAtlasProSetup-v.1.6.exe)
-- Linux x64: [DxAtlasPro-v.1.6-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.6/DxAtlasPro-v.1.6-linux-x64.tar.gz)
+- Windows: [DxAtlasProSetup-v.1.7.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.7/DxAtlasProSetup-v.1.7.exe)
+- Linux x64: [DxAtlasPro-v.1.7-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.7/DxAtlasPro-v.1.7-linux-x64.tar.gz)
 
 See [System Requirements](users_guide/system_requirements.md) and
 [Installation](users_guide/installation.md).
@@ -23,6 +23,12 @@ See [All Releases](https://github.com/VE3NEA/DxAtlasPro/releases)
 <br>
 
 ### Release Notes
+
+#### v.1.7
+
+- fixed a crash at startup when a list was shown in the Lists panel
+- DX Atlas Pro now asks before closing while a program such as DXView is connected to it
+- a DXView call after DX Atlas Pro has closed now gives the error "DX Atlas Pro has been closed" instead of an access violation
 
 #### v.1.6
 
