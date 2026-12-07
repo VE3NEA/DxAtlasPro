@@ -14,9 +14,11 @@ While the **Great Circle** button is down, the map still pans and zooms as usual
 left mouse button and turn the mouse wheel to zoom.
 
 A click of the left mouse button - pressed and released without moving the mouse - freezes the path
-where it is: it stops following the mouse, so you can move the mouse to the [Status Bar](status_bar.md)
-or away to read the bearing and the distance. Another click lets it follow the mouse again. A
-frozen path is frozen on both maps.
+where it is: it stops following the mouse, so you can pan and zoom the map, or move to the other
+map, and the path stays. Another click lets it follow the mouse again. A frozen path is frozen on
+both maps. The [Status Bar](status_bar.md) still describes the point under the mouse, not the end
+of the frozen path, and is blank while the mouse is off the maps: to read the bearing and the
+distance of the frozen path, hold the mouse over its far end.
 
 The bearing and the distance along the great circle, by the short and the long path, are shown in
 the [Status Bar](status_bar.md): the bearing to turn the beam to, and, after **LP**, the opposite
