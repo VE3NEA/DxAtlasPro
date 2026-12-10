@@ -15,6 +15,7 @@
       {
         "files": [
           "images/**",
+          "contributed/**",
           "mobile_guide/*.{png,ico}"
         ]
       }

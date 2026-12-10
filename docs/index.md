@@ -49,3 +49,7 @@ See the [list of features](users_guide/overview.md#features) in the User's Guide
 ## Discussion Group
 
 - [DX Atlas Pro](https://groups.google.com/g/dx-atlas-pro) at Google Groups
+
+## Contributed by Users
+
+- [DX Atlas Pro Tutorial: Quick Start.pdf](contributed/dx_atlas_pro_tutorial_quick_start.pdf)
