@@ -12,6 +12,16 @@
       }
     },
     {
+      "type": "Resource",
+      "source_relative_path": "contributed/dx_atlas_pro_tutorial_quick_start.pdf",
+      "output": {
+        "resource": {
+          "relative_path": "contributed/dx_atlas_pro_tutorial_quick_start.pdf"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Conceptual",
       "source_relative_path": "credits.md",
       "output": {
