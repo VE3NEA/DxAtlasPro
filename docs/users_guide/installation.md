@@ -45,12 +45,27 @@ then click **Run anyway**:
 
 ![The Run anyway button](../images/run-anyway.png)
 
-#### The setup does not start at all
+On some computers there is no **Run anyway** button after **More info**. Unblock the file as
+described in the next section.
+
+#### The setup does not start at all, or there is no Run anyway button
 
 Right-click the downloaded file in File Explorer, choose **Properties**, tick **Unblock** at the
-bottom of the **General** tab, click **OK**, and run the setup again:
+bottom of the **General** tab, click **OK**, and run the setup again. To find the file, press
+**Ctrl+J** in your browser and click **Show in folder** beside it:
 
 ![The Unblock checkbox in the file Properties](../images/unblock.png)
+
+If the **General** tab has no **Unblock** checkbox, or there is still no **Run anyway** button,
+turn off the SmartScreen check while you install:
+
+1. open **Windows Security** from the Start menu and click **App & browser control**;
+2. click **Reputation-based protection settings** and turn **Check apps and files** off;
+3. run the setup;
+4. when the installation has finished, turn **Check apps and files** back on.
+
+If the switch is grayed out, the computer is managed by an employer or another organization, and
+only whoever manages it can allow the setup to run.
 
 #### Smart App Control blocked an app
 
