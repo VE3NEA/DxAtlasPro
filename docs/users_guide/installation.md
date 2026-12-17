@@ -24,6 +24,8 @@ To install a new version, run its setup over the old one. Your settings are kept
 The setup program is not code-signed, so Windows warns about it as it warns about any new
 program from a small developer. Find the message you see below.
 
+<br><br>
+
 #### Edge says the file "isn't commonly downloaded"
 
 In the Downloads list, click **...** beside the file, then **Keep**:
@@ -34,6 +36,8 @@ Edge then asks you to make sure you trust the file. Click the arrow on the **Del
 and choose **Keep anyway**:
 
 ![Edge dialog with the Keep anyway command under the Delete button](../images/keep-anyway.png)
+
+<br><br>
 
 #### "Windows protected your PC"
 
@@ -48,6 +52,8 @@ then click **Run anyway**:
 On some computers there is no **Run anyway** button after **More info**. Unblock the file as
 described in the next section.
 
+<br><br>
+
 #### The setup does not start at all, or there is no Run anyway button
 
 Right-click the downloaded file in File Explorer, choose **Properties**, tick **Unblock** at the
@@ -59,13 +65,25 @@ bottom of the **General** tab, click **OK**, and run the setup again. To find th
 If the **General** tab has no **Unblock** checkbox, or there is still no **Run anyway** button,
 turn off the SmartScreen check while you install:
 
-1. open **Windows Security** from the Start menu and click **App & browser control**;
-2. click **Reputation-based protection settings** and turn **Check apps and files** off;
-3. run the setup;
-4. when the installation has finished, turn **Check apps and files** back on.
+1. open **Windows Security** from the Start menu and click **App & browser control**:
+
+   ![The Windows Security home page](../images/security-at-a-glance.png)
+
+2. click **Reputation-based protection settings**:
+
+   ![The App & browser control page of Windows Security](../images/reputation-based-protection-link.png)
+
+3. turn **Check apps and files** off:
+
+   ![The Check apps and files switch on the Reputation-based protection page](../images/check-apps-and-files.png)
+
+4. run the setup;
+5. when the installation has finished, turn **Check apps and files** back on.
 
 If the switch is grayed out, the computer is managed by an employer or another organization, and
 only whoever manages it can allow the setup to run.
+
+<br><br>
 
 #### Smart App Control blocked an app
 
