@@ -176,6 +176,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/check-apps-and-files.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/check-apps-and-files.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/clock_fixed.png",
       "output": {
         "resource": {
@@ -760,6 +770,16 @@
       "output": {
         "resource": {
           "relative_path": "images/propagation_chart.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/reputation-based-protection-link.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/reputation-based-protection-link.png"
         }
       },
       "version": ""
