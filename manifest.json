@@ -326,6 +326,46 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/gallery/country-colors.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/gallery/country-colors.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/gallery/country-colors_TH.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/gallery/country-colors_TH.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/gallery/dxcc-colors.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/gallery/dxcc-colors.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/gallery/dxcc-colors_TH.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/gallery/dxcc-colors_TH.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/gallery/dxcc-cq-zones.png",
       "output": {
         "resource": {
