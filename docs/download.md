@@ -4,10 +4,10 @@
 
 ### Current Version
 
-DX Atlas Pro v.1.7
+DX Atlas Pro v.1.8
 
-- Windows: [DxAtlasProSetup-v.1.7.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.7/DxAtlasProSetup-v.1.7.exe)
-- Linux x64: [DxAtlasPro-v.1.7-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.7/DxAtlasPro-v.1.7-linux-x64.tar.gz)
+- Windows: [DxAtlasProSetup-v.1.8.exe](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.8/DxAtlasProSetup-v.1.8.exe)
+- Linux x64: [DxAtlasPro-v.1.8-linux-x64.tar.gz](https://github.com/VE3NEA/DxAtlasPro/releases/download/v.1.8/DxAtlasPro-v.1.8-linux-x64.tar.gz)
 
 See [System Requirements](users_guide/system_requirements.md) and
 [Installation](users_guide/installation.md).
@@ -23,6 +23,15 @@ See [All Releases](https://github.com/VE3NEA/DxAtlasPro/releases)
 <br>
 
 ### Release Notes
+
+#### v.1.8
+
+- new Country Colors layer
+- headings box displayed when GC line is frozen
+- colour editor in the Colors dialog improved
+- custom lines set via DXView automation are thinner on a small map
+- the main window now fits on the screen at high display scaling
+- bug fix: the maps no longer stay blank after a graphics device reset
 
 #### v.1.7
 
