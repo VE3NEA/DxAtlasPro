@@ -32,6 +32,7 @@ See [All Releases](https://github.com/VE3NEA/DxAtlasPro/releases)
 - custom lines set via DXView automation are thinner on a small map
 - the main window now fits on the screen at high display scaling
 - bug fix: the maps no longer stay blank after a graphics device reset
+- typo fix in the island names
 
 #### v.1.7
 
