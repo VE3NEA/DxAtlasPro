@@ -98,11 +98,12 @@ everything drawn on the map. It works as the <a href="settings.html">Settings Di
 fold open, <strong>Reset</strong> on a right-click of a field's name, and <strong>OK</strong>, <strong>Apply</strong> and <strong>Cancel</strong>.
 <strong>Apply</strong> redraws both maps in the new colours while the dialog stays open, so you can try a colour
 before you keep it.</p>
-<p><img src="../images/colors_dialog.png" alt="The Colors dialog, Land and Water and Urban Areas open"></p>
+<p><img src="../images/colors_dialog.png" alt="The Colors dialog, Land and Water and Country Colors open"></p>
 <p>Each colour has an opacity as well, so a fill can let the relief show through it.</p>
 <h2 id="picking-a-colour">Picking a Colour</h2>
-<p>Each colour field shows a swatch of the colour and its value, <code>#RRGGBBAA</code> - red, green, blue and
-opacity in hexadecimal. Right-click the value and pick <strong>Copy</strong> to copy it to the clipboard.</p>
+<p>Each colour field shows a swatch of the colour and its value in hexadecimal,
+<code>#RRGGBB</code>, or <code>#AARRGGBB</code> for a colour that is not opaque. Right-click the value and pick
+<strong>Copy</strong> to copy it to the clipboard.</p>
 <p>Click the swatch to open the colour picker:</p>
 <p><img src="../images/color-picker.png" alt="The colour picker open over the Colors dialog"></p>
 <ul>
@@ -114,13 +115,15 @@ top;</li>
 checkerboard shows through, to opaque at the top;</li>
 <li><strong>the bar at the bottom</strong> - the colour picked so far.</li>
 </ul>
+<p>The tabs at the top switch the picker to <strong>Palette</strong>, a grid of ready-made colours, or to
+<strong>Components</strong>, sliders and boxes for each channel and the colour's hexadecimal value.</p>
 <p>The field takes the new colour as you pick it. Click outside the picker or press <strong>Esc</strong> to close
 it, then <strong>Apply</strong> or <strong>OK</strong> to redraw the maps in it.</p>
 <h2 id="sections">Sections</h2>
 <ul>
 <li><strong>Land and Water</strong> - the background, the shallow and the deep sea, the plain land that replaces
 the relief when <strong>Land Relief</strong> is off and the plain sea that replaces the ocean depth when
-<strong>Ocean Relief</strong> is off, the lakes, rivers, urban areas and ice shelves;</li>
+<strong>Ocean Relief</strong> is off, the country colors, the lakes, rivers, urban areas and ice shelves;</li>
 <li><strong>Boundaries</strong> - the coastline; the borders, which strengthen and widen as the map zooms in; the
 four fills of the time zones and their boundaries; the date line;</li>
 <li><strong>Lines</strong> - the graticule, the azimuth and distance lines, the gray line's shadows and
