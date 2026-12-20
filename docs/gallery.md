@@ -45,6 +45,10 @@ Click a picture to see it full size.
       <a href="images/gallery/time-zones.png"><img src="images/gallery/time-zones_TH.png" alt="Time Zones"></a>
       <figcaption>Time Zones</figcaption>
     </figure>
+    <figure>
+      <a href="images/gallery/country-colors.png"><img src="images/gallery/country-colors_TH.png" alt="Country Colors"></a>
+      <figcaption>Country Colors</figcaption>
+    </figure>
   </div>
   <div class="gallery-column">
     <h2>Amateur Radio</h2>
@@ -83,6 +87,10 @@ Click a picture to see it full size.
     <figure>
       <a href="images/gallery/worked-cq-zones.png"><img src="images/gallery/worked-cq-zones_TH.png" alt="Worked CQ Zones"></a>
       <figcaption>Worked CQ Zones</figcaption>
+    </figure>
+    <figure>
+      <a href="images/gallery/dxcc-colors.png"><img src="images/gallery/dxcc-colors_TH.png" alt="DXCC Colors"></a>
+      <figcaption>DXCC Colors</figcaption>
     </figure>
   </div>
 </div>
