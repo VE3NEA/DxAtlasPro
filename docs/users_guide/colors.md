@@ -6,14 +6,15 @@ fold open, **Reset** on a right-click of a field's name, and **OK**, **Apply** a
 **Apply** redraws both maps in the new colours while the dialog stays open, so you can try a colour
 before you keep it.
 
-![The Colors dialog, Land and Water and Urban Areas open](../images/colors_dialog.png)
+![The Colors dialog, Land and Water and Country Colors open](../images/colors_dialog.png)
 
 Each colour has an opacity as well, so a fill can let the relief show through it.
 
 ## Picking a Colour
 
-Each colour field shows a swatch of the colour and its value, `#RRGGBBAA` - red, green, blue and
-opacity in hexadecimal. Right-click the value and pick **Copy** to copy it to the clipboard.
+Each colour field shows a swatch of the colour and its value in hexadecimal,
+`#RRGGBB`, or `#AARRGGBB` for a colour that is not opaque. Right-click the value and pick
+**Copy** to copy it to the clipboard.
 
 Click the swatch to open the colour picker:
 
@@ -27,6 +28,9 @@ Click the swatch to open the colour picker:
   checkerboard shows through, to opaque at the top;
 - **the bar at the bottom** - the colour picked so far.
 
+The tabs at the top switch the picker to **Palette**, a grid of ready-made colours, or to
+**Components**, sliders and boxes for each channel and the colour's hexadecimal value.
+
 The field takes the new colour as you pick it. Click outside the picker or press **Esc** to close
 it, then **Apply** or **OK** to redraw the maps in it.
 
@@ -34,7 +38,7 @@ it, then **Apply** or **OK** to redraw the maps in it.
 
 - **Land and Water** - the background, the shallow and the deep sea, the plain land that replaces
   the relief when **Land Relief** is off and the plain sea that replaces the ocean depth when
-  **Ocean Relief** is off, the lakes, rivers, urban areas and ice shelves;
+  **Ocean Relief** is off, the country colors, the lakes, rivers, urban areas and ice shelves;
 - **Boundaries** - the coastline; the borders, which strengthen and widen as the map zooms in; the
   four fills of the time zones and their boundaries; the date line;
 - **Lines** - the graticule, the azimuth and distance lines, the gray line's shadows and

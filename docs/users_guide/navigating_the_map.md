@@ -55,6 +55,8 @@ The **Home** button on the toolbar shows the whole world on the rectangular map,
 azimuthal map and the globe on your home location; a slid azimuthal map goes back to the middle of
 the screen.
 
+With a menu open, you can drag or zoom the map without closing the menu first.
+
 ## Linking the Two Maps
 
 Alt-click a point on one map, or right-click it and pick **Center Other Map Here**, to centre the

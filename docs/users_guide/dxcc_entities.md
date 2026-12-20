@@ -26,6 +26,9 @@ Hover the mouse over a prefix to see the name of its entity, province or call ar
 area, its definition. Click a prefix to see its [Item Details](item_details.md): the prefix, the CQ
 and ITU zones, the continent, the ADIF number and the local time.
 
+With **Country Colors** on in the [Layers](layers_lines_labels.md) menu, **DXCC Entities** or
+**WAE Entities** colours the land by entity rather than by country.
+
 ## In the Lists Panel
 
 The **DXCC entities** layer of the [Lists Panel](lists_panel.md) lists the entities as a tree: each

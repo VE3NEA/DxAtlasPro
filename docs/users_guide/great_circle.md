@@ -20,6 +20,9 @@ both maps. The [Status Bar](status_bar.md) still describes the point under the m
 of the frozen path, and is blank while the mouse is off the maps: to read the bearing and the
 distance of the frozen path, hold the mouse over its far end.
 
+While the path is frozen, its short path and long path headings are shown in large numbers at
+the bottom of both maps.
+
 The bearing and the distance along the great circle, by the short and the long path, are shown in
 the [Status Bar](status_bar.md): the bearing to turn the beam to, and, after **LP**, the opposite
 bearing and the distance the other way around the Earth. To see them beside the mouse, turn on

@@ -65,7 +65,7 @@ to DX Atlas Pro's features directly; these work differently:
 | `Atlas.LoadPins`, `Map.PinsVisible` | the pins of a DX Atlas 2 pin file drawn as red dots, with their comments as hints |
 | `Atlas.IndexKind` | the Lists panel on the DXCC, Cities or IOTA layer |
 | `Atlas.SaveSettings`, `LoadSettings` | DX Atlas Pro's settings, saved and loaded as JSON; a DX Atlas 2 `.ini` file is not read |
-| custom layers | all five kinds - points, lines, areas, labels and glyphs - with their colours, brightness, fonts and glyph bitmaps; every line is drawn along the great circle |
+| custom layers | all five kinds - points, lines, areas, labels and glyphs - with their colours, brightness, fonts and glyph bitmaps; every line is drawn along the great circle, thinner on a small map |
 | `LabelClicked`, `LabelHintRequest` | raised for labels and glyphs, with the `ILabelInfo` of DX Atlas 2; the hint set in `LabelHintRequest` is shown as before |
 
 Accepted and ignored, as they have nothing to act on in DX Atlas Pro:

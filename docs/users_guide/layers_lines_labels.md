@@ -17,11 +17,14 @@ button's menu, shown only with the Amateur Radio functions on; see
 - **Ocean Relief** - the depth and the shaded relief of the sea floor. Cleared, the sea is one flat
   colour. Clear both to read boundary lines against a plain map; the two flat colours are set in
   the [Colors Dialog](colors.md);
+- **Country Colors** - each country's land in its own colour, in place of the land cover;
 - **Home** - the mark of your home location, a house, or an antenna with the Amateur Radio
   functions on;
 - **Lakes**, **Rivers**, **Ice Shelves** and **Urban Areas**.
 
 ![Shaded relief of the Alps](../images/gallery/alps.png)
+
+![Country Colors](../images/country-colors.png)
 
 ## Lines
 
