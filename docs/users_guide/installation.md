@@ -1,11 +1,10 @@
 # Installation
 
-Download the setup program for Windows, or the archive for Linux, from the
-[Download](https://ve3nea.github.io/DxAtlasPro/download.html) page. Check the [System Requirements](system_requirements.md) first.
+Check the [System Requirements](system_requirements.md) before downloading the setup program.
 
 ## Windows
 
-1. Download the setup program with **Chrome** or **Firefox**. Do not use Edge or Safari: they
+1. [Download](https://ve3nea.github.io/DxAtlasPro/download.html) the setup program with **Chrome** or **Firefox**. Do not use Edge or Safari: they
    make installation more difficult;
 2. when the download has finished, click the folder picture beside the file in the browser's
    downloads list to open its folder in File Explorer:
