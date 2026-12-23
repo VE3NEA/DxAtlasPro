@@ -7,6 +7,8 @@ items:
     href: system_requirements.md
   - name: Installation
     href: installation.md
+  - name: Installation Troubleshooting
+    href: installation_troubleshooting.md
   - name: Trial and Registration
     href: registration.md
   - name: Getting Started
