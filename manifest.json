@@ -246,6 +246,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/download-folder.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/download-folder.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/dxatlaspro_icon.png",
       "output": {
         "resource": {
@@ -1276,6 +1286,16 @@
       "output": {
         ".html": {
           "relative_path": "users_guide/installation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "users_guide/installation_troubleshooting.md",
+      "output": {
+        ".html": {
+          "relative_path": "users_guide/installation_troubleshooting.html"
         }
       },
       "version": ""

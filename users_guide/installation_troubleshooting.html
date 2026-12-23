@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Installation Troubleshooting | DX Atlas Pro </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Installation Troubleshooting | DX Atlas Pro ">
+      
+      
+      <link rel="icon" href="../images/DxAtlasPro.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/VE3NEA/DxAtlasPro/blob/master/docs/users_guide/installation_troubleshooting.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/dxatlaspro_icon.png" alt="DX Atlas Pro">
+            DX Atlas Pro
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="installation-troubleshooting">Installation Troubleshooting</h1>
+
+<p>The DX Atlas Pro setup program is a relatively new application, so Windows warns about it as it
+warns about any new program from a small developer. If you followed the steps in
+<a href="installation.html">Installation</a> and Windows still blocks the setup, find the message you see below.</p>
+<p><br><br></p>
+<h2 id="edge-says-the-file-isnt-commonly-downloaded">Edge says the file &quot;isn't commonly downloaded&quot;</h2>
+<p>If the setup program was downloaded with Edge rather than Chrome or Firefox, Edge may report that
+the file isn't commonly downloaded. To keep the file, click <strong>...</strong> beside it in the Downloads
+list, then <strong>Keep</strong>:</p>
+<p><img src="../images/isnt-commonly-downloaded.png" alt="Edge Downloads list with the Keep command"></p>
+<p>Edge then asks you to make sure you trust the file. Click the arrow on the <strong>Delete</strong> button
+and choose <strong>Keep anyway</strong>:</p>
+<p><img src="../images/keep-anyway.png" alt="Edge dialog with the Keep anyway command under the Delete button"></p>
+<p><br><br></p>
+<h2 id="windows-protected-your-pc">&quot;Windows protected your PC&quot;</h2>
+<p>If <strong>Unblock</strong> was not ticked in the file's Properties before the setup was run, Windows may show
+this message when the setup starts. Click <strong>More info</strong>:</p>
+<p><img src="../images/windows-protected-your-pc.png" alt="The Windows protected your PC message"></p>
+<p>then click <strong>Run anyway</strong>:</p>
+<p><img src="../images/run-anyway.png" alt="The Run anyway button"></p>
+<p>On some computers there is no <strong>Run anyway</strong> button after <strong>More info</strong>. Unblock the file as
+described in the next section.</p>
+<p><br><br></p>
+<h2 id="the-setup-does-not-start-at-all-or-there-is-no-run-anyway-button">The setup does not start at all, or there is no Run anyway button</h2>
+<p>Right-click the downloaded file in File Explorer, choose <strong>Properties</strong>, tick <strong>Unblock</strong> at the
+bottom of the <strong>General</strong> tab, click <strong>OK</strong>, and run the setup again. To find the file, press
+<strong>Ctrl+J</strong> in your browser and click <strong>Show in folder</strong> beside it:</p>
+<p><img src="../images/unblock.png" alt="The Unblock checkbox in the file Properties"></p>
+<p>If the <strong>General</strong> tab has no <strong>Unblock</strong> checkbox, or there is still no <strong>Run anyway</strong> button,
+turn off the SmartScreen check while you install:</p>
+<ol>
+<li><p>open <strong>Windows Security</strong> from the Start menu and click <strong>App &amp; browser control</strong>:</p>
+<p><img src="../images/security-at-a-glance.png" alt="The Windows Security home page"></p>
+</li>
+<li><p>click <strong>Reputation-based protection settings</strong>:</p>
+<p><img src="../images/reputation-based-protection-link.png" alt="The App &amp; browser control page of Windows Security"></p>
+</li>
+<li><p>turn <strong>Check apps and files</strong> off:</p>
+<p><img src="../images/check-apps-and-files.png" alt="The Check apps and files switch on the Reputation-based protection page"></p>
+</li>
+<li><p>run the setup;</p>
+</li>
+<li><p>when the installation has finished, turn <strong>Check apps and files</strong> back on.</p>
+</li>
+</ol>
+<p>If the switch is grayed out, the computer is managed by an employer or another organization, and
+only whoever manages it can allow the setup to run.</p>
+<p><br><br></p>
+<h2 id="smart-app-control-blocked-an-app">Smart App Control blocked an app</h2>
+<p>Smart App Control, where it is on, blocks unsigned programs, and none of the steps above get
+past it. Instead of &quot;Windows protected your PC&quot;, the setup shows this message:</p>
+<p><img src="../images/blocked-an-app.png" alt="The Smart App Control blocked an app message"></p>
+<p>You can see whether Smart App Control is on in Windows Security. Open it from the Start menu
+and click <strong>App &amp; browser control</strong>:</p>
+<p><img src="../images/security-at-a-glance.png" alt="The Windows Security home page"></p>
+<p>then click <strong>Smart App Control settings</strong>:</p>
+<p><img src="../images/app-and-browser-control.png" alt="The App &amp; browser control page of Windows Security"></p>
+<p>To run the setup, set Smart App Control to <strong>Off</strong>. Windows does not let you turn it back on
+later without resetting the computer:</p>
+<p><img src="../images/smart-app-control.png" alt="The Smart App Control settings page"></p>
+
+</article>
+
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>© 2026 Alex Shovkoplyas, VE3NEA ·&nbsp;<a href="https://ve3nea.github.io/DxAtlasPro/privacy.html">Privacy Policy</a> ·&nbsp;<a href="mailto:support@dxatlas.com">support@dxatlas.com</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
