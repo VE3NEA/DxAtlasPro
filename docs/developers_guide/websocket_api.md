@@ -259,6 +259,56 @@ The colours of the map as **Tools > Colors** sets them, the document DX Atlas Pr
 The colours are kept until DX Atlas Pro closes, then the user's own come back; with
 `"persist": true` beside the colours, they are saved to `Colors.json` and replace the user's.
 
+## Locating Callsigns
+
+### calls.locate
+
+`{"calls": ["VE3NEA", "KH6/W1AW", "W1AW/MM"]}` - returns, for each callsign in the order given, its
+location and what DX Atlas Pro knows of its prefix, or null when it cannot be located:
+
+```json
+[
+  {
+    "lat": 49.617, "lon": -85.983,
+    "prefix": "VE.VE3", "kind": "province",
+    "country": "Canada", "province": "Ontario", "provinceId": "ON",
+    "dxcc": 1, "cq": [4], "itu": [3, 4], "ituArrl": [3, 4],
+    "continent": "NA", "timeZone": "America/Rainy_River,America/Toronto"
+  },
+  {
+    "lat": 21.328, "lon": -157.839, "prefix": "KH6", "kind": "dxcc", ...
+    "iota": [{"ref": "OC-019", "name": "Hawaiian Islands"}]
+  },
+  null
+]
+```
+
+A field without a value is left out. All but `lat`, `lon`, `prefix` and `kind` may be missing:
+
+- `lat`, `lon` - the point that stands for the area of the prefix, not the station's own location;
+- `prefix` - the prefix matched, after those of the larger areas it is in, separated by dots;
+- `kind` - what the prefix stands for: `dxcc`, `province`, which may also be a call area, `city`,
+  `station`, or `nonDxcc`, a place that is not a DXCC entity;
+- `country`, `province`, `provinceId`, `city` - the names, and the province's code;
+- `dxcc` - the DXCC entity's number, as in ADIF;
+- `cq`, `itu`, `ituArrl` - the CQ zones and the ITU zones, as the RSGB and the ARRL draw them, that
+  the area of the prefix is in;
+- `continent` - its two-letter code;
+- `timeZone` - the IANA time zone; several are separated by commas, and the ends of a range by `>`;
+- `startDate` - the date from which the entity counts for DXCC;
+- `wae` - the number of the Worked All Europe country that is not a DXCC entity;
+- `wap` - `true` for a prefix of the WAP award's Antarctic bases;
+- `iota` - the IOTA groups of the DXCC entity around the point, each with its reference and name. The
+  station itself may be on another island, or on none.
+
+The most specific prefix decides: a call area or a province rather than the whole country. In a
+portable callsign, the prefix before or after the slash decides, and a digit after it, as in `W1AW/4`,
+is the call area; `/P`, `/M`, `/QRP` and the like are ignored. A prefix that several DXCC entities
+share, such as `FO`, is given the largest of them. A station at sea, `/MM`, or in the air, `/AM`, and
+a callsign with an unknown prefix are null.
+
+DX Atlas Pro versions before this method answer it with error -32601.
+
 ## Subscribing to Events
 
 ### events.subscribe
@@ -298,6 +348,7 @@ ionospheric map).
 | `home.get`, `home.set` | `{lat, lon}` | |
 | `settings.get`, `settings.set` | the settings | |
 | `colors.get`, `colors.set` | the colours, and `persist` | |
+| `calls.locate` | `{calls}` | a location or null for each |
 | `events.subscribe` | `{names}` | |
 | `layers.add` | `{map, style, visible}` | `{layer}` |
 | `layers.set` | `{layer, style, visible, features, above}` | |

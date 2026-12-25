@@ -86,7 +86,7 @@ starts from the defaults below, and `layers.set` merges a new style onto the lay
 {
   "Line":   {"Color": "#FF0000", "Width": 2},
   "Area":   {"Fill": "#40FF0000", "Line": "#FF0000", "Width": 1},
-  "Label":  {"Color": "#FFFFFF", "HaloColor": "#000000", "Size": 12, "Bold": false, "Italic": false, "Font": "", "Offset": true},
+  "Label":  {"Color": "#FFFFFF", "HaloColor": "#000000", "Size": 12, "Bold": false, "Italic": false, "Font": "", "Offset": true, "SkipOverlaps": false},
   "Symbol": {"Shape": "circle", "Image": null, "Color": "#FFFF00", "Size": 6}
 }
 ```
@@ -96,7 +96,8 @@ starts from the defaults below, and `layers.set` merges a new style onto the lay
 - `Label` - the text of the `label` property: its colour, the colour of the halo round it, which a
   transparent colour such as `#00000000` turns off, its size in pixels, bold and italic, and its
   font, the system's default when empty. With `Offset`, the label is drawn beside its point, to the
-  right of the symbol; without it, centred on the point;
+  right of the symbol; without it, centred on the point. `SkipOverlaps` keeps the labels from covering
+  each other, as described [below](#overlapping-labels);
 - `Symbol` - what marks a point: a `Shape`, `circle`, `square`, `triangle`, `diamond`, `cross` or
   `none`, in a `Color`, `Size` pixels across; or, when `Image` names an image strip, the icon the
   feature's `glyph` picks.
@@ -104,6 +105,15 @@ starts from the defaults below, and `layers.set` merges a new style onto the lay
 `Line`, `Area` and `Label` are the same objects, with the same names, as the line, area and label
 colours of `Colors.json` and of the `colors.get` method, so a look copied from one works in the
 other.
+
+### Overlapping Labels
+
+With `"SkipOverlaps": true`, a label is drawn at the first free corner of its point: above right, below
+right, above left, then below left. When none is free, the label is not drawn, though its symbol is.
+The labels are placed in the order of the layers and, within a layer, of its features, so send the most
+important features first. They avoid only the other labels with `SkipOverlaps`, of all clients, and not
+the map's own labels. The places are found again as the map is moved or zoomed, so a label left out
+appears once there is room for it. With `"Offset": false`, a label has one place, on its point.
 
 ## Icons
 
@@ -146,6 +156,9 @@ does:
 ```json
 ← {"jsonrpc": "2.0", "method": "feature.clicked", "params": {"map": 1, "layer": 7, "id": "JA1ABC", "lat": 35.7, "lon": 139.7}}
 ```
+
+On Windows, a client may bring its own window to the front when it receives `feature.clicked`: DX Atlas
+Pro, which the click made the foreground program, gives it the right to.
 
 Where features overlap, the newest layer's feature is the one under the mouse; within a layer, a
 symbol, icon or label comes first, then a line within 4 pixels, then a polygon.
