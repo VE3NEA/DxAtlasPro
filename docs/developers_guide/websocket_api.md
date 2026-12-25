@@ -277,7 +277,6 @@ location and what DX Atlas Pro knows of its prefix, or null when it cannot be lo
   },
   {
     "lat": 21.328, "lon": -157.839, "prefix": "KH6", "kind": "dxcc", ...
-    "iota": [{"ref": "OC-019", "name": "Hawaiian Islands"}]
   },
   null
 ]
@@ -297,9 +296,7 @@ A field without a value is left out. All but `lat`, `lon`, `prefix` and `kind` m
 - `timeZone` - the IANA time zone; several are separated by commas, and the ends of a range by `>`;
 - `startDate` - the date from which the entity counts for DXCC;
 - `wae` - the number of the Worked All Europe country that is not a DXCC entity;
-- `wap` - `true` for a prefix of the WAP award's Antarctic bases;
-- `iota` - the IOTA groups of the DXCC entity around the point, each with its reference and name. The
-  station itself may be on another island, or on none.
+- `wap` - `true` for a prefix of the WAP award's Antarctic bases.
 
 The most specific prefix decides: a call area or a province rather than the whole country. In a
 portable callsign, the prefix before or after the slash decides, and a digit after it, as in `W1AW/4`,
