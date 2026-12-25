@@ -87,7 +87,7 @@ starts from the defaults below, and `layers.set` merges a new style onto the lay
   "Line":   {"Color": "#FF0000", "Width": 2},
   "Area":   {"Fill": "#40FF0000", "Line": "#FF0000", "Width": 1},
   "Label":  {"Color": "#FFFFFF", "HaloColor": "#000000", "Size": 12, "Bold": false, "Italic": false, "Font": "", "Offset": true, "SkipOverlaps": false},
-  "Symbol": {"Shape": "circle", "Image": null, "Color": "#FFFF00", "Size": 6}
+  "Symbol": {"Shape": "circle", "Image": null, "Color": "#FFFF00", "Border": null, "Size": 6}
 }
 ```
 
@@ -99,7 +99,8 @@ starts from the defaults below, and `layers.set` merges a new style onto the lay
   right of the symbol; without it, centred on the point. `SkipOverlaps` keeps the labels from covering
   each other, as described [below](#overlapping-labels);
 - `Symbol` - what marks a point: a `Shape`, `circle`, `square`, `triangle`, `diamond`, `cross` or
-  `none`, in a `Color`, `Size` pixels across; or, when `Image` names an image strip, the icon the
+  `none`, in a `Color`, `Size` pixels across, with a border one pixel wide when `Border` names its colour
+  (a `cross` has none); or, when `Image` names an image strip, the icon the
   feature's `glyph` picks.
 
 `Line`, `Area` and `Label` are the same objects, with the same names, as the line, area and label
