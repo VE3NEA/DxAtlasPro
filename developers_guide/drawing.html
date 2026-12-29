@@ -230,8 +230,8 @@ starts from the defaults below, and <code>layers.set</code> merges a new style o
 <pre><code class="lang-json">{
   &quot;Line&quot;:   {&quot;Color&quot;: &quot;#FF0000&quot;, &quot;Width&quot;: 2},
   &quot;Area&quot;:   {&quot;Fill&quot;: &quot;#40FF0000&quot;, &quot;Line&quot;: &quot;#FF0000&quot;, &quot;Width&quot;: 1},
-  &quot;Label&quot;:  {&quot;Color&quot;: &quot;#FFFFFF&quot;, &quot;HaloColor&quot;: &quot;#000000&quot;, &quot;Size&quot;: 12, &quot;Bold&quot;: false, &quot;Italic&quot;: false, &quot;Font&quot;: &quot;&quot;, &quot;Offset&quot;: true},
-  &quot;Symbol&quot;: {&quot;Shape&quot;: &quot;circle&quot;, &quot;Image&quot;: null, &quot;Color&quot;: &quot;#FFFF00&quot;, &quot;Size&quot;: 6}
+  &quot;Label&quot;:  {&quot;Color&quot;: &quot;#FFFFFF&quot;, &quot;HaloColor&quot;: &quot;#000000&quot;, &quot;Size&quot;: 12, &quot;Bold&quot;: false, &quot;Italic&quot;: false, &quot;Font&quot;: &quot;&quot;, &quot;Offset&quot;: true, &quot;SkipOverlaps&quot;: false},
+  &quot;Symbol&quot;: {&quot;Shape&quot;: &quot;circle&quot;, &quot;Image&quot;: null, &quot;Color&quot;: &quot;#FFFF00&quot;, &quot;Border&quot;: null, &quot;Size&quot;: 6}
 }
 </code></pre>
 <ul>
@@ -240,14 +240,23 @@ starts from the defaults below, and <code>layers.set</code> merges a new style o
 <li><code>Label</code> - the text of the <code>label</code> property: its colour, the colour of the halo round it, which a
 transparent colour such as <code>#00000000</code> turns off, its size in pixels, bold and italic, and its
 font, the system's default when empty. With <code>Offset</code>, the label is drawn beside its point, to the
-right of the symbol; without it, centred on the point;</li>
+right of the symbol; without it, centred on the point. <code>SkipOverlaps</code> keeps the labels from covering
+each other, as described <a href="#overlapping-labels">below</a>;</li>
 <li><code>Symbol</code> - what marks a point: a <code>Shape</code>, <code>circle</code>, <code>square</code>, <code>triangle</code>, <code>diamond</code>, <code>cross</code> or
-<code>none</code>, in a <code>Color</code>, <code>Size</code> pixels across; or, when <code>Image</code> names an image strip, the icon the
+<code>none</code>, in a <code>Color</code>, <code>Size</code> pixels across, with a border one pixel wide when <code>Border</code> names its colour
+(a <code>cross</code> has none); or, when <code>Image</code> names an image strip, the icon the
 feature's <code>glyph</code> picks.</li>
 </ul>
 <p><code>Line</code>, <code>Area</code> and <code>Label</code> are the same objects, with the same names, as the line, area and label
 colours of <code>Colors.json</code> and of the <code>colors.get</code> method, so a look copied from one works in the
 other.</p>
+<h3 id="overlapping-labels">Overlapping Labels</h3>
+<p>With <code>&quot;SkipOverlaps&quot;: true</code>, a label is drawn at the first free corner of its point: above right, below
+right, above left, then below left. When none is free, the label is not drawn, though its symbol is.
+The labels are placed in the order of the layers and, within a layer, of its features, so send the most
+important features first. They avoid only the other labels with <code>SkipOverlaps</code>, of all clients, and not
+the map's own labels. The places are found again as the map is moved or zoomed, so a label left out
+appears once there is room for it. With <code>&quot;Offset&quot;: false</code>, a label has one place, on its point.</p>
 <h2 id="icons">Icons</h2>
 <p><code>images.add</code> sends a PNG of one icon, or of a strip of icons side by side, each <code>cellWidth</code> pixels
 wide, under a name; a layer whose <code>Symbol.Image</code> names it draws, at each point, the icon that the
@@ -278,6 +287,8 @@ that every click sends, and does nothing else in DX Atlas Pro, so the client dec
 does:</p>
 <pre><code class="lang-json">← {&quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;method&quot;: &quot;feature.clicked&quot;, &quot;params&quot;: {&quot;map&quot;: 1, &quot;layer&quot;: 7, &quot;id&quot;: &quot;JA1ABC&quot;, &quot;lat&quot;: 35.7, &quot;lon&quot;: 139.7}}
 </code></pre>
+<p>On Windows, a client may bring its own window to the front when it receives <code>feature.clicked</code>: DX Atlas
+Pro, which the click made the foreground program, gives it the right to.</p>
 <p>Where features overlap, the newest layer's feature is the one under the mouse; within a layer, a
 symbol, icon or label comes first, then a line within 4 pixels, then a polygon.</p>
 <h2 id="z-order">Z-Order</h2>

@@ -358,6 +358,46 @@ applies it as the Settings dialog's OK does, and saves it to the file:</p>
 </code></pre>
 <p>The colours are kept until DX Atlas Pro closes, then the user's own come back; with
 <code>&quot;persist&quot;: true</code> beside the colours, they are saved to <code>Colors.json</code> and replace the user's.</p>
+<h2 id="locating-callsigns">Locating Callsigns</h2>
+<h3 id="callslocate">calls.locate</h3>
+<p><code>{&quot;calls&quot;: [&quot;VE3NEA&quot;, &quot;KH6/W1AW&quot;, &quot;W1AW/MM&quot;]}</code> - returns, for each callsign in the order given, its
+location and what DX Atlas Pro knows of its prefix, or null when it cannot be located:</p>
+<pre><code class="lang-json">[
+  {
+    &quot;lat&quot;: 49.617, &quot;lon&quot;: -85.983,
+    &quot;prefix&quot;: &quot;VE.VE3&quot;, &quot;kind&quot;: &quot;province&quot;,
+    &quot;country&quot;: &quot;Canada&quot;, &quot;province&quot;: &quot;Ontario&quot;, &quot;provinceId&quot;: &quot;ON&quot;,
+    &quot;dxcc&quot;: 1, &quot;cq&quot;: [4], &quot;itu&quot;: [3, 4], &quot;ituArrl&quot;: [3, 4],
+    &quot;continent&quot;: &quot;NA&quot;, &quot;timeZone&quot;: &quot;America/Rainy_River,America/Toronto&quot;
+  },
+  {
+    &quot;lat&quot;: 21.328, &quot;lon&quot;: -157.839, &quot;prefix&quot;: &quot;KH6&quot;, &quot;kind&quot;: &quot;dxcc&quot;, ...
+  },
+  null
+]
+</code></pre>
+<p>A field without a value is left out. All but <code>lat</code>, <code>lon</code>, <code>prefix</code> and <code>kind</code> may be missing:</p>
+<ul>
+<li><code>lat</code>, <code>lon</code> - the point that stands for the area of the prefix, not the station's own location;</li>
+<li><code>prefix</code> - the prefix matched, after those of the larger areas it is in, separated by dots;</li>
+<li><code>kind</code> - what the prefix stands for: <code>dxcc</code>, <code>province</code>, which may also be a call area, <code>city</code>,
+<code>station</code>, or <code>nonDxcc</code>, a place that is not a DXCC entity;</li>
+<li><code>country</code>, <code>province</code>, <code>provinceId</code>, <code>city</code> - the names, and the province's code;</li>
+<li><code>dxcc</code> - the DXCC entity's number, as in ADIF;</li>
+<li><code>cq</code>, <code>itu</code>, <code>ituArrl</code> - the CQ zones and the ITU zones, as the RSGB and the ARRL draw them, that
+the area of the prefix is in;</li>
+<li><code>continent</code> - its two-letter code;</li>
+<li><code>timeZone</code> - the IANA time zone; several are separated by commas, and the ends of a range by <code>&gt;</code>;</li>
+<li><code>startDate</code> - the date from which the entity counts for DXCC;</li>
+<li><code>wae</code> - the number of the Worked All Europe country that is not a DXCC entity;</li>
+<li><code>wap</code> - <code>true</code> for a prefix of the WAP award's Antarctic bases.</li>
+</ul>
+<p>The most specific prefix decides: a call area or a province rather than the whole country. In a
+portable callsign, the prefix before or after the slash decides, and a digit after it, as in <code>W1AW/4</code>,
+is the call area; <code>/P</code>, <code>/M</code>, <code>/QRP</code> and the like are ignored. A prefix that several DXCC entities
+share, such as <code>FO</code>, is given the largest of them. A station at sea, <code>/MM</code>, or in the air, <code>/AM</code>, and
+a callsign with an unknown prefix are null.</p>
+<p>DX Atlas Pro versions before this method answer it with error -32601.</p>
 <h2 id="subscribing-to-events">Subscribing to Events</h2>
 <h3 id="eventssubscribe">events.subscribe</h3>
 <p><code>{&quot;names&quot;: [&quot;map.clicked&quot;, &quot;feature.clicked&quot;]}</code> - the events this connection is sent from now on,
@@ -490,6 +530,11 @@ ionospheric map).</p>
 <td><code>colors.get</code>, <code>colors.set</code></td>
 <td>the colours, and <code>persist</code></td>
 <td></td>
+</tr>
+<tr>
+<td><code>calls.locate</code></td>
+<td><code>{calls}</code></td>
+<td>a location or null for each</td>
 </tr>
 <tr>
 <td><code>events.subscribe</code></td>
